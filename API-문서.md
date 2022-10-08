@@ -31,6 +31,26 @@ Category: User
 | **Auth**   | required |
 
 
+| **API Name**   |  **Get User**        |
+------|---|
+| **설명** | 현재 유저의 정보를 취득합니다. |
+| **Method** |    GET    |  
+| **Path**   |  /api/v1/user |
+| **Params**  |  none  |
+| **Request**   | none |   
+| **Response**   | User |
+| **Auth**   | required |
+
+| **API Name**   |  **Put User**        |
+------|---|
+| **설명** | 유저 정보를 수정합니다. |
+| **Method** |    PUT    |  
+| **Path**   |  /api/v1/user |
+| **Params**  |  none  |
+| **Request**   | User `수정할 항목만 보내도 OK. 예) {nickname : abc} / token_id는 수정 불가`  |   
+| **Response**   | User |
+| **Auth**   | required |
+
 
 
 ## Todo
