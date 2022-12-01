@@ -154,7 +154,7 @@ Category: Receipt
 | **Path**   | /api/v1/receipt/pinned |
 | **Params**  |  none |
 | **Request**   | body: Receipt |   
-| **Response**   | none(status만 return) |
+| **Response**   | Receipt |
 | **Auth**   | required |
 
 | **API Name**   |  **PUT Pinned Receipt**        |
