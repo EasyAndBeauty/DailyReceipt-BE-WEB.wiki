@@ -154,7 +154,7 @@ Category: Receipt
 | **Path**   | /api/v1/receipt/pinned |
 | **Params**  |  none |
 | **Request**   | body: Receipt |   
-| **Response**   | Receipt |
+| **Response**   | {id: number;}  `receipt의 등록을 완료하고 테이블에서 생성된 receipt의 id를 돌려줍니다.`  |
 | **Auth**   | required |
 
 | **API Name**   |  **PUT Pinned Receipt**        |
