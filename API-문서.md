@@ -15,12 +15,12 @@ Category: User
 | **설명** | 카카오에서 받은 인가코드를 서버에 전하고 JWT와 기존 회원 여부를 반환합니다. |
 | **Method** | GET      |  
 | **Path**   | /auth/kakao/callback |
-| **Params**  |  code(required, 프론트가 카카오 로그인시 받은 인가코드)  |
+| **Params**  |  code(required, 프론트에서 카카오 로그인시 받은 인가코드)  |
 | **Request**   | none |   
 | **Response**   | {accessToken:string(JWT), refreshToken:string(JWT), first:boolean} |
 | **Auth**   | none |
 
-| **API Name**   |  **re-issuance**        |
+| **API Name**   |  **Post Re-issuance User Token**        |
 ------|---|
 | **설명** | 리프레쉬 토큰은 유효하나 액세스 토큰이 만료되었을 때, 액세스 토큰을 재발급합니다. |
 | **Method** |    POST    |  
@@ -147,7 +147,7 @@ Category: Receipt
 | **Response**   | Receipt[] |
 | **Auth**   | required |
 
-| **API Name**   |  **POST Pinned Receipt**        |
+| **API Name**   |  **Post Pinned Receipt**        |
 |------|---|
 | **설명** | 영수증을 등록합니다. |
 | **Method** |   POST    |  
@@ -157,7 +157,7 @@ Category: Receipt
 | **Response**   | {id: number;}  `receipt의 등록을 완료하고 테이블에서 생성된 receipt의 id를 돌려줍니다.`  |
 | **Auth**   | required |
 
-| **API Name**   |  **PUT Pinned Receipt**        |
+| **API Name**   |  **Put Pinned Receipt**        |
 |------|---|
 | **설명** | 영수증을 수정합니다. |
 | **Method** |   PUT    |  
@@ -167,3 +167,5 @@ Category: Receipt
 | **Response**   | Receipt |
 | **Auth**   | required |
 
+
+- 23.08.04 수정 내용 : API 이름의 메소드 명 표기방법 통일
